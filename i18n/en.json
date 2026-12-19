@@ -1,0 +1,12 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, in production mode (`--development` for the debug page).",
+  "` runs the framework's own CLI (vendor/bin/laminas) in the web container,",
+  "` says what the app is; `--laminas-cli",
+  "` sets up webship-js with the Laminas step pack; `--run` runs the suite.",
+  "`--composer-script",
+  "`bash cmd-laminas-project.sh",
+  "`bash cmd-tools-laminas-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type php (PHP 8.4, MariaDB, each container capped at 1 GB) at https://"
+]

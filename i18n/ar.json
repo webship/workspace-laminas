@@ -1,0 +1,14 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, in production mode (`--development` for the debug page).": ".ddev.site، في وضع الإنتاج (`--development` لصفحة التصحيح).",
+  "` runs the framework's own CLI (vendor/bin/laminas) in the web container,": "` يشغّل سطر أوامر إطار العمل نفسه (vendor/bin/laminas) في حاوية الويب،",
+  "` says what the app is; `--laminas-cli": "` يعرض ما هو التطبيق؛ `--laminas-cli",
+  "` sets up webship-js with the Laminas step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Laminas؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`--composer-script": "`--composer-script",
+  "`bash cmd-laminas-project.sh": "`bash cmd-laminas-project.sh",
+  "`bash cmd-tools-laminas-cli.sh": "`bash cmd-tools-laminas-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type php (PHP 8.4, MariaDB, each container capped at 1 GB) at https://": "في مشروع DDEV من النوع php (PHP 8.4 وMariaDB، وكل حاوية محدودة بـ 1 GB) على https://",
+  "Laminas / Mezzio": "Laminas / Mezzio",
+  "A builder for apps of the Laminas middleware framework (the official skeleton, with the test app and the default accounts), and the framework's own CLI tool": "منشئ لتطبيقات إطار عمل Laminas للبرمجيات الوسيطة (الهيكل الرسمي، مع تطبيق الاختبار والحسابات الافتراضية)، وأداة سطر أوامر إطار العمل نفسه"
+}
